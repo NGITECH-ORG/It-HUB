@@ -1,20 +1,33 @@
-
 ## Screenshots
 
 ### Dashboard
-![IT-HUB Dashboard](Dashboard.png)
-![IT-HUB Dashboard](sigin_tickets.png)
+
+![IT Hub dashboard](Dashboard.png)
+
+### Sign-in and IT tickets
+
+![Sign-in and IT tickets](sigin_tickets.png)
+
+### My work
+
+![My work](my_work.png)
 
 ### 2FA codes
-![2FA codes](2FA%codes.png)
+
+![2FA codes](2FA%20codes.png)
 
 ### Hardware
-![Hardware](Hardware.png)
-![Hardware](Hardware%details.png)
 
-### Password and access
-![Password and access](Password%and%access.png)
+![Hardware inventory](Hardware.png)
 
-### System and links
-![System and links](System%and%links.png)
-![System and links](System%and%links%details.png)
+![Hardware details](Hardware%20details.png)
+
+### Passwords and access
+
+![Passwords and access](Password%20and%20access.png)
+
+### Systems and links
+
+![Systems and links](System%20and%20links.png)
+
+![System details](System%20and%20links%20details.png)
