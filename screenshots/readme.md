@@ -5,20 +5,16 @@
 ![IT-HUB Dashboard](Dashboard.png)
 ![IT-HUB Dashboard](sigin_tickets.png)
 
-### Network Topology
-![Network Topology](lldp_topology.png)
+### 2FA codes
+![2FA codes](2FA codes.png)
 
-### Device Discovery
-![Device Discovery](device_discovery.png)
+### Hardware
+![Hardware](Hardware.png)
+![Hardware](Hardware details.png)
 
-### Device Inspector
-![Device Inspector](device_inspector.png)
-![Device Inspector](device_inspector_list.png)
+### Password and access
+![Password and access](Password and access.png)
 
-### VLAN Analysis
-![VLAN Analysis](vlan_analysis.png)
-![VLAN Analysis](vlan_analysis_inspect.png)
-
-### Monitoring
-![Monitoring](monitoring.png)
-
+### System and links
+![System and links](System and links.png)
+![System and links](System and links details.png)
